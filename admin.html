@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Enginow admin dashboard to view contact submissions.">
+    <meta name="api-base-url" content="http://localhost:4000">
+    <title>Admin Dashboard - Enginow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header>
+        <div class="nav-wrapper">
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+            <label for="nav-toggle" class="nav-icon" aria-label="Toggle navigation menu"><span class="nav-icon-text">☰</span></label>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="admin.html">Admin</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" class="container">
+        <section class="page-header">
+            <h1>Admin Dashboard</h1>
+            <p>Read-only view of messages submitted via the contact form.</p>
+        </section>
+
+        <section class="section">
+            <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
+                <h2 style="margin: 0;">Submissions</h2>
+                <button class="btn-primary" id="refresh-submissions" type="button">Refresh</button>
+            </div>
+            <div class="loading" id="submissions-loading">Loading messages...</div>
+            <div class="empty-state hidden" id="submissions-empty">No messages yet. New submissions will appear here.</div>
+            <div class="table-wrapper">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Message</th>
+                            <th>Submitted</th>
+                        </tr>
+                    </thead>
+                    <tbody id="submissions-body"></tbody>
+                </table>
+            </div>
+            <div class="status form-status" data-status aria-live="polite"></div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com" class="social-icon" aria-label="Facebook">📘</a>
+                    <a href="https://www.twitter.com" class="social-icon" aria-label="Twitter">🐦</a>
+                    <a href="https://www.linkedin.com" class="social-icon" aria-label="LinkedIn">💼</a>
+                    <a href="https://www.youtube.com" class="social-icon" aria-label="YouTube">▶</a>
+                    <a href="https://www.instagram.com" class="social-icon" aria-label="Instagram">📷</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>About Enginow</h3>
+                <p>Empowering individuals worldwide with cutting-edge technology education. Learn, build, and grow with our comprehensive courses.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Enginow. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <a href="#top" class="scroll-top" aria-label="Scroll to top">↑</a>
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+
